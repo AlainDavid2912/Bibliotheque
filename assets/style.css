@@ -1,0 +1,177 @@
+/* =========================
+🌐 STYLE GLOBAL
+========================= */
+
+body {
+    background: #f4f6f9;
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+/* =========================
+🧭 NAVBAR
+========================= */
+
+.navbar {
+    background: #1f2937 !important;
+    padding: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+    color: white !important;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #f1c40f !important;
+}
+
+/* =========================
+📦 CONTAINER PRINCIPAL
+========================= */
+
+.container {
+    margin-top: 30px;
+}
+
+.container-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+/* =========================
+📊 DASHBOARD CARDS
+========================= */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* couleurs dashboard */
+.bg-primary {
+    background: #3498db !important;
+}
+
+.bg-success {
+    background: #2ecc71 !important;
+}
+
+.bg-warning {
+    background: #f39c12 !important;
+}
+
+/* =========================
+📚 FORMULAIRES
+========================= */
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52,152,219,0.5);
+}
+
+/* =========================
+🔘 BOUTONS
+========================= */
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.btn-primary {
+    background: #3498db;
+    color: white;
+}
+
+.btn-success {
+    background: #2ecc71;
+    color: white;
+}
+
+.btn-warning {
+    background: #f39c12;
+    color: white;
+}
+
+/* =========================
+📋 TABLES
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:hover {
+    background: #f1f1f1;
+}
+
+/* =========================
+📱 RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .navbar {
+        text-align: center;
+    }
+}
